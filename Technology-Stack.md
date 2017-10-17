@@ -11,7 +11,7 @@ We configured JHipster to generate a SPA using the above technologies.
 
 # Back-end
 
-- [Spring (Security, MVC REST, DATA JPA](https://spring.io/)
+- [Spring (Security, MVC REST, DATA JPA)](https://spring.io/)
 - [Bean Validation](http://beanvalidation.org/)
 - [Jackson](https://github.com/FasterXML/jackson)
 - [Metrics](http://metrics.dropwizard.io/3.2.3/)
