@@ -1,6 +1,6 @@
 # Application Generation/Bootstrapping
 
-We chose [JHipster](http://www.jhipster.tech/) because it is an extremely fast app generator that gives us a very nice base project which comes with things such as authentication, authorization, CRUD and a whole SPA + RESTful API + DB out of the box. This allows us to focus solely on the functionality of our app without having to worry about any of those things. The other advantage is that every single technology is open-source and since the backend uses Java, it can be deployed on any system.
+We chose [JHipster](http://www.jhipster.tech/) because it is an extremely fast app generator that gives us a very nice base project which comes with things such as authentication, authorization, CRUD and a whole SPA + RESTful API + DB out of the box. This allows us to focus solely on the functionality of our app without having to worry about any of those things. The other advantage is that every single technology is open-source and since the back-end uses Java, it can be deployed on any operative system.
 
 # Front-end
 
