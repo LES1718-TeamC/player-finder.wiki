@@ -21,5 +21,5 @@ We configured JHipster to generate a SPA using the above technologies.
 - [Elasticsearch](https://www.elastic.co/)
 - [MySQL](https://www.mysql.com/)
 
-We configured JHipster to generate the backend using the above technologies.
+We configured JHipster to generate the back-end application using the above technologies.
 
