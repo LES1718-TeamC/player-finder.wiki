@@ -2,6 +2,8 @@
 
 ![presentation](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Presentation%20Page.png?raw=true)
 
+![register](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Register%20Page.png?raw=true)
+
 ## User Stories and Acceptance Tests
 
 As a Visitor, 
