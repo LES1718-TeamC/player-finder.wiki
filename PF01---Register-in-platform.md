@@ -6,9 +6,9 @@
 
 ## User Stories and Acceptance Tests
 
-As a Visitor, 
-I want to register in the platform, 
-So that I can use the platform.
+	As a Visitor, 
+	I want to register in the platform, 
+	So that I can use the platform.
 
 ### Scenario: User is registered on the platform
 
