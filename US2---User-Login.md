@@ -34,11 +34,11 @@ So that I can create/join a game.
 		* Username:  ----------------
 		* password: mypasswrong
 
-                * Username: luismelo
+		* Username: luismelo
 		* password: ----------------
 
-                * Username: notexistinginDB
-                * password: notexistinginDB
+		* Username: notexistinginDB
+		* password: notexistinginDB
 
 
 
