@@ -9,7 +9,7 @@
     So that I can use the application in my preferred language.
 
 
-### Scenario:  User try to update is profile
+### Scenario:  User decide the language
 
 	- In Presentation Page insert the combobox for language
 	- Select a language
