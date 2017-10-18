@@ -27,13 +27,16 @@ So that I can create/join a game.
 		* Username: luismelo
 		* password: mypass
 
-        - Example of Error (error in username and email)
+	- Example of Error (error in username and email)
 		* Username: luismelo
 		* password: mypasswrong
+
 		* Username:  ----------------
 		* password: mypasswrong
+
                 * Username: luismelo
 		* password: ----------------
+
                 * Username: notexistinginDB
                 * password: notexistinginDB
 
