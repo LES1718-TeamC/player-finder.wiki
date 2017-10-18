@@ -87,4 +87,3 @@ US12 - Search
     As a Administrator,
     I want to monitor the performance of the platform
     So that I can improve the performance for users.
-
