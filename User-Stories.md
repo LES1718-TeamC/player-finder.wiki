@@ -3,7 +3,7 @@
     I want to register in the platform, 
     So that I can use the platform.
 
-# [PF02](https://github.com/LES1718-TeamC/player-finder/wiki/PF02---User-Login) - [User Login](https://www.pivotaltracker.com/story/show/151979252)
+# [PF02](https://github.com/LES1718-TeamC/player-finder/wiki/PF02--User-Login) - [User Login](https://www.pivotaltracker.com/story/show/151979252)
 
     As a Visitor, 
     I want to login in the platform, 
