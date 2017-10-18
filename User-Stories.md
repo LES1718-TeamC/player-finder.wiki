@@ -3,12 +3,11 @@
     I want to register in the platform, 
     So that I can use the platform.
 
+# US2) User Login
 
-# US2) User Login	
-
-   As a Vistor, 
-   I want to login in the platform, 
-   So that I can create/join a game. 
+    As a Visitor, 
+    I want to login in the platform, 
+    So that I can create/join a game.
 
 # US3) Create a game
 
@@ -88,7 +87,6 @@ US12) Search
     As a Administrator,
     I want to monitor the performance of the platform
     So that I can improve the performance for users.
-
 
 
 
