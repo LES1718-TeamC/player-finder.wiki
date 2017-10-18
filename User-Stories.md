@@ -3,86 +3,86 @@
     I want to register in the platform, 
     So that I can use the platform.
 
-# US2) User Login
+# US2 - User Login
 
     As a Visitor, 
     I want to login in the platform, 
     So that I can create/join a game.
 
-# US3) Create a game
+# US3 - Create a game
 
     As a User, 
     I want to create a new game, 
     So that others can join.
 
-# US4)  Join a slot in a game
+# US4 -  Join a slot in a game
 
 	As a User,
         I want to be able to join an existing game, 
         So that I can have fun.
 
-# US5) Edit the game
+# US5 - Edit the game
        
        As a game owner, 
        I want to update an existing game, 
        So that I can change information about the game.
 
-# US6) Delete Game
+# US6 - Delete Game
 
       As a game owner,
       I want to delete an existing game,
       So that I can cancel it.
 
-# US7) Cancel my slot
+# US7 - Cancel my slot
      
       As a player,
       I want to cancel my registration,
       So that I can't participate in this game.
 
-# US8) My Games
+# US8 - My Games
 
      As a player,
      I want to see the all my games,
      So that I can´t forget any game.
 
-# US9) List games
+# US9 - List games
 
      As a User,
      I want to see all the games,
      So that I can monitor the games.
 
-# US10) Logout
+# US10 - Logout
 
      As a User,
      I want to logout, 
      So I can leave the platform.
 
-# US11) Edit profile
+# US11 - Edit profile
 
      As a User,
      I want to edit my profile,
      So I can update my data.
 
-US12) Search
+US12 - Search
 
      As a User, 
      I want to search for a game, 
      So that I can monitor it.
 
-# US13) Translation 
+# US13 - Translation 
 
     As a Visitor,
     I want to decide the language for the platform,
     So that I can understand better.
 
 
-# US14) Register in the platform with a social account
+# US14 - Register in the platform with a social account
 
     As a Visitor, 
     I want to register in the platform with a social account, 
     So that I can use the platform.
 
-# US15) Performance metrics
+# US15 - Performance metrics
 
     As a Administrator,
     I want to monitor the performance of the platform
