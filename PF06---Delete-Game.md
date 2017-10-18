@@ -4,9 +4,9 @@
 
 ## User Stories and Acceptance Tests
 
-As a game owner,
-I want to delete an existing game,
-so that I can cancel it.
+	As a game owner,
+	I want to delete an existing game,
+	so that I can cancel it.
 
 ### Scenario: Game owner try to delete an existing game
 
