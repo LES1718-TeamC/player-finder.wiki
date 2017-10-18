@@ -21,7 +21,7 @@
         I want to be able to join an existing game, 
         So that I can have fun.
 
-# US5 - Edit the game
+# [PF05](https://github.com/LES1718-TeamC/player-finder/wiki/PF05-Edit-the-game) - [Edit the game](https://www.pivotaltracker.com/story/show/151979265)
        
        As a game owner, 
        I want to update an existing game, 
