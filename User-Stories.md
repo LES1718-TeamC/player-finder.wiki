@@ -63,7 +63,7 @@
      I want to edit my profile,
      So I can update my data.
 
-# [PF12](https://github.com/LES1718-TeamC/player-finder/wiki/PF12-Search) - ![Search](https://www.pivotaltracker.com/story/show/152066604)
+# [PF12](https://github.com/LES1718-TeamC/player-finder/wiki/PF12-Search) - [Search Games](https://www.pivotaltracker.com/story/show/152066604)
 
      As a User, 
      I want to search for a game, 
