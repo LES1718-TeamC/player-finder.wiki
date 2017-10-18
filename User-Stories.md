@@ -1,4 +1,4 @@
-# [PF01](https://github.com/LES1718-TeamC/player-finder/wiki/PF01---Register-in-plataform)- [Register in plataform](https://www.pivotaltracker.com/story/show/151971795)
+# [PF01](https://github.com/LES1718-TeamC/player-finder/wiki/PF01---Register-in-platform)- [Register in platform](https://www.pivotaltracker.com/story/show/151971795)
     As a Visitor, 
     I want to register in the platform, 
     So that I can use the platform.
