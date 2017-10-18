@@ -1,5 +1,6 @@
 ## Mockup
 
+![login](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Login%20Page.png?raw=true)
 
 
 ## User Stories and Acceptance Tests
