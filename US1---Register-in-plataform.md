@@ -1,6 +1,6 @@
 ## Mockup
 
-
+![presentation](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Presentation%20Page.png?raw=true)
 
 ## User Stories and Acceptance Tests
 
