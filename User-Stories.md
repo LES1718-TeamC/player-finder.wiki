@@ -69,7 +69,7 @@
      I want to search for a game, 
      So that I can monitor it.
 
-# [PF13](https://github.com/LES1718-TeamC/player-finder/wiki/PF13)-Translation) - [Translation](https://www.pivotaltracker.com/story/show/152067302) 
+# [PF13](https://github.com/LES1718-TeamC/player-finder/wiki/PF13-Translation) - [Translation](https://www.pivotaltracker.com/story/show/152067302) 
 
     As a Visitor,
     I want to decide the language for the platform,
