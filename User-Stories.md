@@ -1,15 +1,15 @@
-# [US1](https://github.com/LES1718-TeamC/player-finder/wiki/US1---Register-in-plataform)- [Register in plataform](https://www.pivotaltracker.com/story/show/151971795)
+# [PF01](https://github.com/LES1718-TeamC/player-finder/wiki/US1---Register-in-plataform)- [Register in plataform](https://www.pivotaltracker.com/story/show/151971795)
     As a Visitor, 
     I want to register in the platform, 
     So that I can use the platform.
 
-# [US2](https://github.com/LES1718-TeamC/player-finder/wiki/US2---User-Login) - [User Login](https://www.pivotaltracker.com/story/show/151979252)
+# [PF02](https://github.com/LES1718-TeamC/player-finder/wiki/US2---User-Login) - [User Login](https://www.pivotaltracker.com/story/show/151979252)
 
     As a Visitor, 
     I want to login in the platform, 
     So that I can create/join a game.
 
-# US3 - Create a game
+# [PF03](https://github.com/LES1718-TeamC/player-finder/wiki/US3---Create-a-Game) - [Create a game](https://www.pivotaltracker.com/story/show/151979260)
 
     As a User, 
     I want to create a new game, 
