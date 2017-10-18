@@ -57,13 +57,13 @@
      I want to logout, 
      So I can leave the platform.
 
-# US11 - Edit profile
+# [PF11](https://github.com/LES1718-TeamC/player-finder/wiki/PF11-Edit-profile) - [Edit profile](https://www.pivotaltracker.com/story/show/152054633)
 
      As a User,
      I want to edit my profile,
      So I can update my data.
 
-US12 - Search
+# US12 - Search
 
      As a User, 
      I want to search for a game, 
