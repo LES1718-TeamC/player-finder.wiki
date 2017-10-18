@@ -1,0 +1,48 @@
+## Mockup
+
+
+
+## User Stories and Acceptance Tests
+
+As a Visitor, 
+I want to login in the platform, 
+So that I can create/join a game.
+
+### Scenario: User try to login in the platform
+
+	- Insert username and password
+	- Click login
+	- User should be redirect to Home Screen
+
+
+
+### Validations:
+	* Username and password should not be empty
+	* User must be registered in the database (existing username and password)
+
+
+### Test Data
+
+	- Example of Success:
+		* Username: luismelo
+		* password: mypass
+
+        - Example of Error (error in username and email)
+		* Username: luismelo
+		* password: mypasswrong
+		* Username:  ----------------
+		* password: mypasswrong
+                * Username: luismelo
+		* password: ----------------
+                * Username: notexistinginDB
+                * password: notexistinginDB
+
+
+
+### Acceptance test
+
+| Input  | Expected Result |
+| ------------- | ------------- |
+| Insert only the Username and click Login |  A red message is show to de the user: "Username or Password is invalid. Please try again."|
+| Insert Username and Password that isn't register and click Login | A red message is show to de the user: "Username or Password is invalid. Please try again."|
+| Insert Username and Password that is register and click Login | The user is redirect to the Home Screen.|
