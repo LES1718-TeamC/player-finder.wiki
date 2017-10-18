@@ -39,7 +39,7 @@
       I want to cancel my registration,
       So that I can't participate in this game.
 
-# [PF08](https://github.com/LES1718-TeamC/player-finder/wiki/PF08-My-Games) - [https://www.pivotaltracker.com/story/show/151979765](My Games)
+# [PF08](https://github.com/LES1718-TeamC/player-finder/wiki/PF08-My-Games) - [My Games](https://www.pivotaltracker.com/story/show/151979765)
 
      As a player,
      I want to see the all my games,
