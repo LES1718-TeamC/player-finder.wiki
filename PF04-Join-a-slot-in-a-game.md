@@ -4,9 +4,9 @@
 
 ## User Stories and Acceptance Tests
 
-As a User, 
-I want to be able to join an existing game,
-so that I can have fun.
+	As a User, 
+	I want to be able to join an existing game,
+	so that I can have fun.
 
 ### Scenario: User is registered on the platform
 
