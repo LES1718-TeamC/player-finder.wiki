@@ -5,9 +5,9 @@
 
 ## User Stories and Acceptance Tests
 
-As a Visitor,
-I want to login in the platform,
-So that I can create/join a game.
+        As a Visitor,
+	I want to login in the platform,
+	So that I can create/join a game.
 
 ### Scenario: User try to login in the platform
 
