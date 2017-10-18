@@ -76,13 +76,20 @@
     So that I can understand better.
 
 
-# US14 - Register in the platform with a social account
+# [PF14](https://github.com/LES1718-TeamC/player-finder/wiki/PF14-Register-in-the-platform-with-a-social-account) - [Register in the platform with a social account](https://www.pivotaltracker.com/story/show/152067328)
 
     As a Visitor, 
     I want to register in the platform with a social account, 
     So that I can use the platform.
 
-# US15 - Performance metrics
+# US15 - Register with a social account
+
+    As a Visitor,
+    I want to sign in in the platform with a social account, 
+    So that I can use the platform.
+
+
+# US16 - Performance metrics
 
     As a Administrator,
     I want to monitor the performance of the platform
