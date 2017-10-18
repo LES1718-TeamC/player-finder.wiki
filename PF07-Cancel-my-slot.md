@@ -4,9 +4,9 @@
 
 ## User Stories and Acceptance Tests
 
-As a player,
-I want to cancel my registration,
-so that I can't participate in this game.
+	As a player,
+	I want to cancel my registration,
+	so that I can't participate in this game.
 
 ### Scenario: Player want to cancel the slot
 
