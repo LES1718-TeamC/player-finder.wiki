@@ -27,7 +27,7 @@
        I want to update an existing game, 
        So that I can change information about the game.
 
-# US6 - Delete Game
+# [PF06](https://github.com/LES1718-TeamC/player-finder/wiki/PF06---Delete-Game) - [Delete Game](https://www.pivotaltracker.com/story/show/151979268)
 
       As a game owner,
       I want to delete an existing game,
