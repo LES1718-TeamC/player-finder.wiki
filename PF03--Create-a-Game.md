@@ -60,6 +60,6 @@ So that others can join.
 | Insert Title, Location, Date, Duration, Number of players and open slots (open slot greater than number of players) and click Submit | A red message is show to the user saying that Open Slot should be less than number of players.|
 | Insert Title, Location, Date, Duration, Number of players and open slots (Date less than actual date) and click Submit | red message is show to the user saying that Date should be greater than actual date.|
 | Click Cancel | The user is redirect to the Home Screen.|
-| Insert Title, Location, Date, Duration, Number of players and open slots (open slot greater than number of players) and click Submit  | The user is redirect to the Home Screen.|
+| At home screen click in the add game icon| The game popup is trigger.  |
 | Insert Title, Location, Date, Duration, Number of players and open slots (open slot less than number of players and date greater than actual date) and click Submit  | The user is redirect to the Home Screen.|
 | Verify in the table that the game was created | It is verify with success.|
