@@ -5,9 +5,9 @@
 
 ## User Stories and Acceptance Tests
 
-As a User,
-I want to create a new game,
-So that others can join.
+	As a User,
+	I want to create a new game,
+	So that others can join.
 
 ### Scenario: User USER try to create a new game
 
