@@ -15,7 +15,7 @@
     I want to create a new game, 
     So that others can join.
 
-# [PF04](https://github.com/LES1718-TeamC/player-finder/wiki/PF04-Join-a-slot-in-a-game) -  [https://www.pivotaltracker.com/story/show/151979262](Join a slot in a game)
+# [PF04](https://github.com/LES1718-TeamC/player-finder/wiki/PF04-Join-a-slot-in-a-game) - [Join a slot in a game](https://www.pivotaltracker.com/story/show/151979262)
 
 	As a User,
         I want to be able to join an existing game, 
