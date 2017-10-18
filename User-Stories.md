@@ -51,7 +51,7 @@
      I want to see all the games,
      So that I can monitor the games.
 
-# US10 - Logout
+# [PF10](https://github.com/LES1718-TeamC/player-finder/wiki/PF10-Logout) - [Logout](https://www.pivotaltracker.com/story/show/152054238)
 
      As a User,
      I want to logout, 
