@@ -9,7 +9,7 @@
     I want to login in the platform, 
     So that I can create/join a game.
 
-# [PF03](https://github.com/LES1718-TeamC/player-finder/wiki/US3---Create-a-Game) - [Create a game](https://www.pivotaltracker.com/story/show/151979260)
+# [PF03](https://github.com/LES1718-TeamC/player-finder/wiki/PF03--Create-a-Game) - [Create a game](https://www.pivotaltracker.com/story/show/151979260)
 
     As a User, 
     I want to create a new game, 
