@@ -64,4 +64,4 @@ So that I can change information about the game.
 | If you are the game owner, at home screen click in the edit icon| The game popup is trigger.|
 | Verify that informaion didn't change.| It is verify with success.|
 | Change Title and click Submit  | The user is redirect to the Home Screen.|
-| Verify in the table that the game was changed | It is verify with success.|
+| Verify at the game table that the game was changed | It is verify with success.|
