@@ -1,1 +1,1 @@
-![Product Vision Board](https://imgur.com/a/q5kyM)
+![Product Vision Board](https://i.imgur.com/H99ier9.png)
