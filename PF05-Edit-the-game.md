@@ -4,9 +4,9 @@
 
 ## User Stories and Acceptance Tests
 
-As a game owner, 
-I want to update an existing game, 
-So that I can change information about the game.
+	As a game owner, 
+	I want to update an existing game, 
+	So that I can change information about the game.
 
 
 ### Scenario: Game owner try to edit an existing game
