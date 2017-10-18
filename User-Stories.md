@@ -33,7 +33,7 @@
       I want to delete an existing game,
       So that I can cancel it.
 
-# US7 - Cancel my slot
+# [PF07](https://github.com/LES1718-TeamC/player-finder/wiki/PF07-Cancel-my-slot) - [Cancel my slot](https://www.pivotaltracker.com/story/show/151979273)
      
       As a player,
       I want to cancel my registration,
