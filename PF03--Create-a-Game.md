@@ -1,5 +1,6 @@
 ## Mockup
 
+![create_game](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/New%20Game%20Page.png?raw=true)
 
 
 ## User Stories and Acceptance Tests
