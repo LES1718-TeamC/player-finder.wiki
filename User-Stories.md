@@ -1,9 +1,9 @@
-# [PF01](https://github.com/LES1718-TeamC/player-finder/wiki/US1---Register-in-plataform)- [Register in plataform](https://www.pivotaltracker.com/story/show/151971795)
+# [PF01](https://github.com/LES1718-TeamC/player-finder/wiki/PF01---Register-in-plataform)- [Register in plataform](https://www.pivotaltracker.com/story/show/151971795)
     As a Visitor, 
     I want to register in the platform, 
     So that I can use the platform.
 
-# [PF02](https://github.com/LES1718-TeamC/player-finder/wiki/US2---User-Login) - [User Login](https://www.pivotaltracker.com/story/show/151979252)
+# [PF02](https://github.com/LES1718-TeamC/player-finder/wiki/PF02---User-Login) - [User Login](https://www.pivotaltracker.com/story/show/151979252)
 
     As a Visitor, 
     I want to login in the platform, 
@@ -87,5 +87,4 @@ US12 - Search
     As a Administrator,
     I want to monitor the performance of the platform
     So that I can improve the performance for users.
-
 
