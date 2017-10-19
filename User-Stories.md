@@ -61,7 +61,7 @@
 
 	As a User,
 	I want to edit my profile,
-	So that I can update my personal information.
+	So I can update my personal information.
 
 # [PF12](https://github.com/LES1718-TeamC/player-finder/wiki/PF12-Search-Games) - [Search Games](https://www.pivotaltracker.com/story/show/152066604)
 
