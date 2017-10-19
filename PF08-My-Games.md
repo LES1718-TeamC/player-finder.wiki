@@ -6,7 +6,7 @@
 
 	As a player,
 	I want to see the all my games,
-	so that I can´t forget any game.
+	So that I can´t forget any game.
 
 ### Scenario: User can see all the games that he created or joined (the games aren't achieved).
 
