@@ -3,7 +3,7 @@
 ![login](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Login%20Page.png?raw=true)
 
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a Visitor,
 	I want to login in the platform,
@@ -47,6 +47,7 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Insert only the Username and click Login |  A red message is show to de the user: "Username or Password is invalid. Please try again."|
-| Insert Username and Password that isn't register and click Login | A red message is show to de the user: "Username or Password is invalid. Please try again."|
+| Click Login. |  A red message is shown to the user: "Username or Password is invalid. Please try again."|
+| Insert only the Username and click Login |  A red message is show to the user: "Username or Password is invalid. Please try again."|
+| Insert Username and Password that isn't register and click Login | A red message is shown to the user: "Username or Password is invalid. Please try again."|
 | Insert Username and Password that is register and click Login | The user is redirect to the Home Screen.|
