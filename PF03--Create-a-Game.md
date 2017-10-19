@@ -43,10 +43,10 @@
 		* # of Players - 10
 		* Open Slots - 2
 
-	- Example of Error (error in username and email)
+	- Example of Error
 		* Nothing filled
-                * Date less than actual date
-                * Open slot greater than number of players
+		* Date less than actual date
+		* Open slot greater than number of players
 
 ### Pre-Conditions 
 
