@@ -1,0 +1,23 @@
+## Mockup
+
+![metrics_1](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/metrics.png?raw=true)
+
+## User Stories and Acceptance Tests
+
+	As a Administrator,
+	I want to monitor the performance of the platform
+	So that I can improve the performance for users.
+
+
+### Scenario:  Administrator can monitor the performance 
+
+	- In login page login as administrator
+	- The Applications metrics are open
+	
+
+
+### Acceptance test
+
+| Input  | Expected Result |
+| ------------- | ------------- |
+| Insert username and password of Administrator. | You are redirect to aplications metrics.|
