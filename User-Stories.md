@@ -45,7 +45,7 @@
      I want to see the all my games,
      So that I can´t forget any game.
 
-# [PF09](https://github.com/LES1718-TeamC/player-finder/wiki/PF09-List-all-games) - [List games](https://www.pivotaltracker.com/story/show/151979779)
+# [PF09](https://github.com/LES1718-TeamC/player-finder/wiki/PF09-List-all-games) - [List all games](https://www.pivotaltracker.com/story/show/151979779)
 
      As a User,
      I want to see all the games,
