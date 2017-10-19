@@ -4,7 +4,7 @@
 
 ![register](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Register%20Page.png?raw=true)
 
-## User Storie and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a Visitor, 
 	I want to register in the platform, 
@@ -42,7 +42,7 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Click on "Register for free" option in presentation page| The page for registration is shown.  |
-| Insert only the Name and click Register | A red pop up should appear in the text boxes where the error occurs.|
-| Insert a Name, Username, Email, Password and Password Confirmation such as password is different from Password Confirmation such as password  and click Register | A red pop up should appear in the text boxes where the error occurs.|
-| Insert a Name, Username, Email, Password and Password Confirmation such as password is the same as Password Confirmation such as password  and click Register | A green pop up should appear and the user should become automatically authenticated|
+| Click on "Register for free" option in presentation page. | The page for registration is shown.  |
+| Insert only the Name and click Register. | A red pop up should appear in the text boxes where the error occurs.|
+| Insert a Name, Username, Email, Password and Password Confirmation such as password is different from Password Confirmation such as password  and click Register. | A red pop up should appear in the text boxes where the error occurs.|
+| Insert a Name, Username, Email, Password and Password Confirmation such as password is the same as Password Confirmation such as password  and click Register. | A green pop up should appear and the user should become automatically authenticated.|
