@@ -4,7 +4,7 @@
 
 ![register](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Register%20Page.png?raw=true)
 
-## User Stories and Acceptance Tests
+## User Storie and Acceptance Tests
 
 	As a Visitor, 
 	I want to register in the platform, 
