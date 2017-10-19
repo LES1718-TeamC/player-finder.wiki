@@ -6,7 +6,7 @@
 
 	As a User,
 	I want to edit my profile,
-	So that I can update my personal information.
+	So I can update my personal information.
 
 ### Scenario:  User try to update is profile
 
