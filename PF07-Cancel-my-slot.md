@@ -18,7 +18,6 @@
 ### Test Data
 
 	- Example of Success:
-		Joined:
 		* Title - Game place
 		* Location - Indoor Arca D'Agua
 		* Date - 09-12-2017
@@ -37,6 +36,6 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you have already joined a game, at home screen click in the remove button from the slot| A popup is trigger with the information  "You have been removed from the game".  |
+| If you have already joined a game, at home screen, click in the remove button from the slot| A popup is trigger with the information  "You have been removed from the game".  |
 | Verify in the game table that you can join the slot again| It is verify with success.|
 | Verify in the game table that the open slot increased.| It is verify with success.|
