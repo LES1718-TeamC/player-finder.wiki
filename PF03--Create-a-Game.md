@@ -3,13 +3,13 @@
 ![create_game](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/New%20Game%20Page.png?raw=true)
 
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a User,
 	I want to create a new game,
 	So that others can join.
 
-### Scenario: User USER try to create a new game
+### Scenario: User try to create a new game
 
       - In Home Screen add a button to create a new game
       - Click the create button
@@ -39,16 +39,19 @@
 		* Title - Company Game
 		* Location - Indoor Arca D'Agua
 		* Date - 19-10-2017
-		* Duration - spinner
-		* # of Players - Combobox
-		* Open Slots - Combobox
+		* Duration - 1h
+		* # of Players - 10
+		* Open Slots - 2
 
 	- Example of Error (error in username and email)
 		* Nothing filled
                 * Date less than actual date
                 * Open slot greater than number of players
 
-      - Assumptions: The User is already loged in!
+### Pre-Conditions 
+
+	The user is already logged in.
+	
 
 ### Acceptance test
 
