@@ -3,7 +3,7 @@
 ![allgames](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Home%20Screen.png?raw=true)
 
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a User,
 	I want to see all the games,
@@ -23,13 +23,14 @@
 		* Open Slots
 		* Location
 		* Owner
-		* Status (?)
+		* Status 
 		Actions:
 		* If  the user is the game owner you can edit the game;
 		* If  the user is not the game owner and one slots >0 he can join the game.
 	
 
-### Assumptions: 
+### Pre-Conditions 
+
 	The user is already logged in.
 	
 
