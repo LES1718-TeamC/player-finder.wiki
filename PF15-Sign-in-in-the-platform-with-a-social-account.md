@@ -2,7 +2,7 @@
 
 ![signinfacebook](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Login%20Page.png?raw=true)
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a User,
 	I want to sign in in the platform with a social account, 
@@ -14,8 +14,8 @@
 	- In login page insert a login with social account like Facebook
 	- Select Facebook login
 
-### Assumptions: 
-	The user is already in login page..
+### Pre-Conditions 
+	The user is already in login page.
 	
 ### Acceptance test
 
