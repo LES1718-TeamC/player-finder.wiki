@@ -4,7 +4,7 @@
 
 ![metrics_2](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/metrics_1.png?raw=true)
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a Administrator,
 	I want to monitor the performance of the platform
