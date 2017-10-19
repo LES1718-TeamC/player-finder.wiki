@@ -2,7 +2,7 @@
 
 ![facebook_register](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Presentation%20Page.png)
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a Visitor, 
 	I want to register on the platform with a social account, 
@@ -11,7 +11,7 @@
 
 ### Scenario:  Visitor try to sign in with a social account
 
-	- In Presentation Page insert register with social account like Facebook
+	- In Presentation Page insert a button to register with a social account such as Facebook
 	- Select Facebook register
 
 ### Acceptance test
