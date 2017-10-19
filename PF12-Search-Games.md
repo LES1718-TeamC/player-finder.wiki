@@ -21,8 +21,8 @@
 	- Example of Success:
 		* 19-12-2017
 		* Indoor Arca D'Agua
-		
-        - Example of Error:
+			
+	- Example of Error:
 		* 05-10-2017
 		* Matosinhos games
 
