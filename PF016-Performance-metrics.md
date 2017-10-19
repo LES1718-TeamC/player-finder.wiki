@@ -22,4 +22,4 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Insert username and password of Administrator. | You are redirect to aplications metrics.|
+| Insert username and password for Administrator. | You are redirect to aplications metrics.|
