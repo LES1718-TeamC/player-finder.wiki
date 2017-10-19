@@ -2,6 +2,8 @@
 
 ![metrics_1](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/metrics.png?raw=true)
 
+![metrics_2](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/metrics_1.png?raw=true)
+
 ## User Stories and Acceptance Tests
 
 	As a Administrator,
