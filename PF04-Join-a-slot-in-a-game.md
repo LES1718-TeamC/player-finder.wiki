@@ -8,7 +8,7 @@
 	I want to be able to join an existing game,
 	So that I can have fun.
 
-### Scenario: User is registered in the platform
+### Scenario: User want to join a slot
 
 	- Player want to join a game
 	- Find the game want to join
@@ -28,6 +28,7 @@
 		* Status - Pending
 
 ### Pre-Conditions  
+
 	The user is already logged in.
 	A game that I am not the owner exists. 
 	The game exist and open slots > 0.
