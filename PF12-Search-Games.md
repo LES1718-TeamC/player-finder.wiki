@@ -4,7 +4,7 @@
 
 ![mygamessearch](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/My%20Games.png?raw=true)
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a User, 
 	I want to search for a game, 
@@ -16,10 +16,10 @@
 	- In Home Screen or My Games add search bar
 	- Insert a date in the search bar
 
-### Assumptions: 
+### Pre-Conditions 
+
 	The user is already logged in.
 	
-
 ### Acceptance test
 
 | Input  | Expected Result |
