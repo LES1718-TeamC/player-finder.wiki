@@ -2,18 +2,18 @@
 
 ![mygames](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/My%20Games.png?raw=true)
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a player,
 	I want to see the all my games,
 	so that I can´t forget any game.
 
-### Scenario: User can see all the games that he created or joined and the games aren't achieved.
+### Scenario: User can see all the games that he created or joined (the games aren't achieved).
 
 	- Insert a button Home Screen: "My Games"
 	- Click in My Games button
 	- The My Games Screen is shown with my game list
-	- The game list has:
+	- The game list has a table:
 		* Title 
 		* Date
 		* Duration
@@ -23,19 +23,42 @@
 		* Owner
 		* Status 
 		Actions:
-		* If  the user is the game owner you can edit the game;
-		* If  the user is not the game owner and joined it he can cancel.
+		* If the user is the game owner you can edit the game;
+		* If the user is not the game owner and joined it he can cancel.
 	
+### Test Data
 
-### Assumptions: 
+	- Example of Success:
+		Created:
+		* Title - Company Game
+		* Location - Indoor Arca D'Agua
+		* Date - 19-12-2017
+		* Duration - 1h
+		* # of Players - 10
+		* Open Slots - 3
+		* Status - Pending
+		Joined:
+		* Title - Game place
+		* Location - Indoor Arca D'Agua
+		* Date - 09-12-2017
+		* Duration - 1h
+		* # of Players - 10
+		* Open Slots - 1
+		* Status - Pending
+
+
+
+### Pre-Conditions 
+
 	The user is already logged in.
+	A game should be insert.
 	
 
 ### Acceptance test
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you haven't created or joined a game, at home screen click "My Games" | You are redirect to My Games page with the game tables empty. |
+| If you haven't created or joined a game, at home screen, click "My Games" | You are redirect to My Games page with the game tables empty. |
 | Click add game and insert a new game. | The game is created with sucess.|
 | Verify in the game table that you have an insert in the table with the new game.| It is verify with success.|
 | Click Home. | You are redirect to the Home Screen.|
