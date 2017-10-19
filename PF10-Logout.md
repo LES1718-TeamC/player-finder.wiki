@@ -2,7 +2,7 @@
 
 ![Logout](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Home%20Screen.png?raw=true)
 
-## User Stories and Acceptance Tests
+## User Story and Acceptance Tests
 
 	As a User,
 	I want to logout, 
@@ -15,7 +15,8 @@
 	- Click in logout button in Home Screen.
 	
 
-### Assumptions: 
+### Pre-Conditions 
+
 	The user is already logged in.
 	
 
