@@ -29,7 +29,7 @@
 ### Pre-Conditions 
 
 	The user is already logged in.
-        A game should be insert.
+	A game should be insert.
 	
 ### Acceptance test
 
