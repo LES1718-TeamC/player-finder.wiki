@@ -5,7 +5,7 @@
 
 # [PF02](https://github.com/LES1718-TeamC/player-finder/wiki/PF02--User-Login) - [User Login](https://www.pivotaltracker.com/story/show/151979252)
 
-    As a Visitor, 
+    As a User, 
     I want to login in the platform, 
     So that I can create/join a game.
 
