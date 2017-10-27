@@ -5,7 +5,7 @@
 
 ## User Story and Acceptance Tests
 
-	As a Visitor,
+	As a User,
 	I want to login in the platform,
 	So that I can create/join a game.
 
