@@ -4,3 +4,4 @@
 + [Product Vision](https://github.com/TeamC-LES/player-finder/wiki/product-vision)
 + [Technology Stack](https://github.com/TeamC-LES/player-finder/wiki/technology-stack)
 + [Sprint 1](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-1)
++ [Sprint 2](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-2)
