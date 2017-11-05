@@ -47,9 +47,11 @@ So that I can improve the performance for users.
 
 # Retrospective
 
-| What went wrong? | What went right? | Things to stop | Things to continue |
-| |  |  |  |
-| |  |  |  |
-| |  |  |  |
-| |  |  |  |
+| What went wrong? | What went right? | Things to stop |Things to continue |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
 
