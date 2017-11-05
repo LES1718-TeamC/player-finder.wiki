@@ -44,14 +44,16 @@ So that I can improve the performance for users.
 
 ### Demo
 
+![demo1_1](https://github.com/LES1718-TeamC/player-finder/blob/dev/docs/sprint/nov-05-2017%2016-08-18.gif?raw=true)
+
+![demo1_2](https://github.com/LES1718-TeamC/player-finder/blob/dev/docs/sprint/nov-05-2017%2016-09-07.gif?raw=true)
 
 
 # Retrospective
 
-| What went wrong? | What went right? | Things to stop |Things to continue |
-| ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-
+| What did we do all? | What should we have done better? | What should we start doing? | What should we stop doing? |  What should we keep doing? |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| The users stories to do in this sprint were well selected.  | Time: I think I left for the end to finish the user stories. We should manager better time. | Interact a little more. Code review. | Assign the user story to myself before start working on it.  | Test the user stories after finishing it. |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
