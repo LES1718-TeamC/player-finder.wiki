@@ -9,34 +9,31 @@
 
 ### User Stories
 
-PF01- Register in platform
+**PF01- Register in platform**
 
 As a Visitor, 
 I want to register in the platform, 
 So that I can use the platform.
 
-PF02 - User Login
+**PF02 - User Login**
 
 As a User, 
 I want to login in the platform, 
 So that I can create/join a game.
 
-PF10 - Logout
+**PF10 - Logout**
 
  As a User,
  I want to logout, 
  So I can leave the platform.
 
-PF13 - Translation
+**PF13 - Translation**
 
 As a Visitor,
 I want to decide the language for the platform,
 So that I can understand better.
 
-As a User,
-I want to sign in in the platform with a social account, 
-So that I can use the platform.
-PF16 - Performance Metrics
+**PF16 - Performance Metrics**
 
 As a Administrator,
 I want to monitor the performance of the platform
