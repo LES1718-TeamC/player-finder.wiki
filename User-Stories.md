@@ -82,7 +82,7 @@
     I want to register in the platform with a social account, 
     So that I can use the platform.
 
-# [PF15](https://github.com/LES1718-TeamC/player-finder/wiki/PF15-Sign-in-in-the-platform-with-a-social-account) - [Register with a social account](https://www.pivotaltracker.com/story/show/152095425)
+# [PF15](https://github.com/LES1718-TeamC/player-finder/wiki/PF15-Sign-in-in-the-platform-with-a-social-account) - [Login with a social account](https://www.pivotaltracker.com/story/show/152095425)
 
     As a User,
     I want to sign in in the platform with a social account, 
