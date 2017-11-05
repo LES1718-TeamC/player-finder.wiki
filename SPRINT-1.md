@@ -35,11 +35,15 @@ So that I can understand better.
 
 **PF16 - Performance Metrics**
 
-As a Administrator,
+3As a Administrator,
 I want to monitor the performance of the platform
 So that I can improve the performance for users.
 
 * All stories were finished.
+
+
+### Demo
+
 
 
 # Retrospective
@@ -50,5 +54,4 @@ So that I can improve the performance for users.
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-
 
