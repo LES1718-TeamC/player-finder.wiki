@@ -53,7 +53,7 @@ So that I can improve the performance for users.
 
 | What did we do all? | What should we have done better? | What should we start doing? | What should we stop doing? |  What should we keep doing? |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| The users stories to do in this sprint were well selected.  | Time: I think I left for the end to finish the user stories. We should manager better time. | Interact a little more. Code review. | Assign the user story to myself before start working on it.  | Test the user stories after finishing it. |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| The user stories to do in this sprint were well selected.  | Time: I think I left for the end to finish the user stories. We should manager better time. | Interact a little more. Code review. | Assign the user story to myself before start working on it.  | Test the user stories after finishing it. |
+| We select the user stories to this sprint in a conservative way.  | We should have dedicated more time to the tasks. | we should start to do meetings (in person or not) to review the work we have in hands. | we should stop starting all user stories at one time | we should continue testing the software produced along the way. |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
