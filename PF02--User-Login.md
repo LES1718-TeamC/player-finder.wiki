@@ -46,4 +46,4 @@
 | Click Sign In. |  A red message is shown to the user: "Username or Password is invalid. Please try again."|
 | Insert only the Username and click Login |  A red message is show to the user: "Username or Password is invalid. Please try again."|
 | Insert Username and Password that isn't register and click Login | A red message is shown to the user: "Username or Password is invalid. Please try again."|
-| Insert Username and Password that is register and click Login | The user is redirect to the ![Home Screen](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
+| Insert Username and Password that is register and click Login | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
