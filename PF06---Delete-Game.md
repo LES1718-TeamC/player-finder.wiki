@@ -10,22 +10,6 @@
 
 ### Scenario: Game owner try to delete an existing game
 
-	- In Home Screen, if you are the game owner, add a button to edit the game
-	- If you are the game owner, in Home Screen, click in the edit button
-	- A popup is triggered
-	- Show the form with the title "+ Game" that will contain all the information completed:
-		* Title - input
-		* Location - autocomplete box
-		* Date - date field
-		* Duration - spinner
-		* Number of Players - Combobox
-		* Open Slots - Combobox
-		Actions:
-		* Submit - button
-		* Cancel - button
-		* Remove
-	- Click Remove
-
 ### Validations:
 	* The game have a new status at the games table: canceled.
 
@@ -34,11 +18,11 @@
 	- Example of Success:
 		* Title - Company Game
 		* Location - Indoor Arca D'Agua
-		* Date - 19-12-2017
-		* Duration - 1h
+		* Starting Date - 19-12-2017 18h
+		* Finishing Date - 19-12-2017 19h
 		* # of Players - 10
 		* Open Slots - 3
-		* Status - Pending		
+		* Status - Canceled		
 
 ### Pre-Conditions 
 
