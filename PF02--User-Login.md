@@ -11,11 +11,6 @@
 
 ### Scenario: User try to login in the platform
 
-	- Insert username and password
-	- Click login
-	- User should be redirect to Home Screen
-
-
 
 ### Validations:
 	* Username and password should not be empty
@@ -47,6 +42,7 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
+| Click Sign In into Account. | Visitor is redirect to the login page. |
 | Click Login. |  A red message is shown to the user: "Username or Password is invalid. Please try again."|
 | Insert only the Username and click Login |  A red message is show to the user: "Username or Password is invalid. Please try again."|
 | Insert Username and Password that isn't register and click Login | A red message is shown to the user: "Username or Password is invalid. Please try again."|
