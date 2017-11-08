@@ -42,13 +42,14 @@
 
 ### Pre-Conditions 
 
-	The user is already logged in.
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
 	A Game is already been created and you are the owner.
 
 ### Acceptance test
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you are the game owner, at home screen, click in the edit icon| The game popup is trigger.  |
-| Click Delete | The user is redirect to the Home Screen.|
-| Verify in the game table that the game status changed to canceled | It is verify with success.|
+| If you are the game owner, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the edit icon.| The game edit page is shown.  |
+| Click Delete icon. | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
+| Verify in the game table that the game status changed to canceled. | It is verify with success.|
