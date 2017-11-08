@@ -34,6 +34,6 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you have already joined a game, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the remove button from the slot| A popup is trigger with the information  "You have been removed from the game".  |
-| Verify in the game table that you can join the slot again| It is verify with success.|
+| If you have already joined a game, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the remove button on the game table at the home page.| A popup is trigger with the information  "You have been removed from the game".  |
+| Verify in the game table that you can join the slot again.| It is verify with success.|
 | Verify in the game table that the open slot increased.| It is verify with success.|
