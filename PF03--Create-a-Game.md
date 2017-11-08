@@ -21,8 +21,8 @@
 	- Example of Success:
 		* Title - Company Game
 		* Location - Indoor Arca D'Agua
-		* Date - 19-10-2017
-		* Duration - 1h
+		* Starting Date -  19-10-2017 18h
+		* Finishing Date - 19-10-2017 19h
 		* # of Players - 10
 		* Open Slots - 2
 
