@@ -35,7 +35,7 @@ So that I can understand better.
 
 **PF16 - Performance Metrics**
 
-3As a Administrator,
+As a Administrator,
 I want to monitor the performance of the platform
 So that I can improve the performance for users.
 
