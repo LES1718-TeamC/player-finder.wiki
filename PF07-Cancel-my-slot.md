@@ -28,7 +28,8 @@
 
 	The user is already logged in: 
 	Account> Sign In > Insert Username (luismelo) and Password (mypass)
-	The user have already joined a [game](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).
+	The user have already joined a 
+	[game](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).
 
 ### Acceptance test
 
