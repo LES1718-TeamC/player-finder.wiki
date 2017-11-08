@@ -14,7 +14,8 @@
 ### Scenario:  Administrator can monitor the performance 
 
 ### Pre-Condition
-	- In login page you should login has administrator: Username - admin and Password - admin
+	- In login page you should login has administrator: 
+	 Username - admin and Password - admin
 	
 ### Acceptance test
 
