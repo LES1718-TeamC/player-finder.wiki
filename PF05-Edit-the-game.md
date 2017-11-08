@@ -48,6 +48,6 @@
 | Change open slots (open slot less than number of players) and date (Date less than actual date) and click Submit. | A red message is shown to the user saying that Date should be greater than actual date.|
 | Click Cancel. | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
 | If you are the game owner, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the edit icon.| The game edit page is shown.|
-| Verify that informaion didn't change.| It is verify with success.|
+| Verify that information didn't change.| It is verify with success.|
 | Change Title and click Submit  | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
 | Verify at the game table that the game was changed. | It is verify with success.|
