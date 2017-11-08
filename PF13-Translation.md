@@ -6,7 +6,7 @@
 
     As a Visitor,
     I want to decide the language for the platform,
-    So that I can use the application in my preferred language.
+    So that I can use the application in my favorite language.
 
 
 ### Scenario:  Visitor decides the language for the platform
