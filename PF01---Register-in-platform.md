@@ -38,7 +38,7 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Click on "Register for free" option in presentation page. | The page for registration is shown.  |
+| Click on "Join Now!" option in presentation page. | The page for registration is shown.  |
 | Insert only the Name and click Register. | A red pop up should appear in the text boxes where the error occurs.|
 | Insert a Name, Username, Email, Password and Password Confirmation such as password is different from Password Confirmation such as password  and click Register. | A red pop up should appear in the text boxes where the error occurs.|
 | Insert a Name, Username, Email, Password and Password Confirmation such as password is the same as Password Confirmation such as password  and click Register. | A green pop up should appear and the user should become automatically authenticated.|
