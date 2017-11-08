@@ -11,22 +11,6 @@
 
 ### Scenario: Game owner try to edit an existing game
 
-	- In Home Screen, if you are the game owner add a button to edit the game
-	- If you are the game owner, in Home Screen, click in the edit button
-	- A popup is triggered
-	-  Show the form with the title "+ Game" that will contain all the information completed:    
-	    * Title - input
-	    * Location - autocomplete box
-	    * Date - date field
-	    * Duration - spinner
-	    * Number of Players - Combobox
-	    * Open Slots - Combobox
-	    Actions:
-	    * Submit - button
-	    * Cancel - button
-	- Edit the information
-	- Click Submit
-
 ### Validations:
 	* All the information should be insert
 	* Date should be greater than actual Date
@@ -37,8 +21,8 @@
 	- Example of Success:
 	    * Title - Company Game
 	    * Location - Indoor Arca D'Agua
-	    * Date - 19-10-2017
-	    * Duration - 1h
+	    * Starting Date - 19-10-2017 18h
+	    * Finishing Date - 19-10-2017 19h
 	    * # of Players - 10
 	    * Open Slots - 1
 
@@ -50,19 +34,20 @@
 
 ### Pre-Conditions 
 
-	The user is already logged in.
-	A Game is already been created and you are the owner.
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
+	A Game has already been created and you are the owner.
 
 ### Acceptance test
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you are the game owner, at home screen, click in the edit icon| The game popup is trigger.  |
-| Change Title and clean all the other fields of input and click Submit | A red message is shown to the user saying what is the field he forgot to field.|
-| Insert Location, Date, Duration, Number of players and Open Slots (open slot greater than number of players) and click Submit. | A red message is show to the user saying that Open Slot should be less than number of players.|
-| Change open slots (open slot less than number of players) and date (Date less than actual date) and click Submit | A red message is shown to the user saying that Date should be greater than actual date.|
-| Click Cancel | The user is redirect to the Home Screen.|
-| If you are the game owner, at home screen, click in the edit icon| The game popup is trigger.|
+| If you are the game owner, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the edit icon.| The game edit page is shown.  |
+| Change Title and clean all the other fields of input and click Submit. | A red message is shown to the user saying what is the field he forgot to field.|
+| Insert Location,  Starting Date and Hour, Finishing Date and Hour, Number of players and Open Slots (open slot greater than number of players) and click Submit. | A red message is show to the user saying that Open Slot should be less than number of players.|
+| Change open slots (open slot less than number of players) and date (Date less than actual date) and click Submit. | A red message is shown to the user saying that Date should be greater than actual date.|
+| Click Cancel. | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
+| If you are the game owner, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the edit icon.| The game edit page is shown.|
 | Verify that informaion didn't change.| It is verify with success.|
-| Change Title and click Submit  | The user is redirect to the Home Screen.|
+| Change Title and click Submit  | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
 | Verify at the game table that the game was changed. | It is verify with success.|
