@@ -55,5 +55,5 @@ So that I can improve the performance for users.
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | The user stories to do in this sprint were well selected.  | Time: I think I left for the end to finish the user stories. We should manager better time. | Interact a little more. Code review. | Assign the user story to myself before start working on it.  | Test the user stories after finishing it. |
 | We select the user stories to this sprint in a conservative way.  | We should have dedicated more time to the tasks. | we should start to do meetings (in person or not) to review the work we have in hands. | we should stop starting all user stories at one time | we should continue testing the software produced along the way. |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| We discussed and selected the most appropriated user stories for the sprint  | Manage time better  | Have a better sense of time  | Dedicate more time to tasks  | Continue testing the issues  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
