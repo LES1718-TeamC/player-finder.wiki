@@ -33,7 +33,8 @@
 
 ### Pre-Conditions 
 
-	The user is already logged in: Account> Sign In > Insert Username (luismelo) and Password (mypass)
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
 	
 
 ### Acceptance test
