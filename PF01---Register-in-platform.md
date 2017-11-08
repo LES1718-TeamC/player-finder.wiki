@@ -12,10 +12,6 @@
 
 ### Scenario: User is registered on the platform
 
-	- Access application
-	- Click the Sign In button
-	- Enter Username, Name, Email and password (All required)
-
 ### Validations:
 		* Password must be at least 6 characters
 		* Password and your confirmation will be the same
