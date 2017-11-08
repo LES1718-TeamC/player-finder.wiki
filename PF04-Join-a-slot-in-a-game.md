@@ -10,12 +10,6 @@
 
 ### Scenario: User want to join a slot
 
-	- Player want to join a game
-	- Find the game want to join
-	- If open slots > 0 add the add button
-	- Click on add button
-	- A popup is triggered: "You have been added to the game"
-
 ### Test Data
 
 	- Example of Success:
@@ -29,7 +23,8 @@
 
 ### Pre-Conditions  
 
-	The user is already logged in.
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
 	A game that I am not the owner exists. 
 	The game exist and open slots > 0.
 
