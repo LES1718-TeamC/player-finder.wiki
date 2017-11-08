@@ -33,7 +33,7 @@
 
 ### Pre-Conditions 
 
-	The user is already logged in.
+	The user is already logged in: Account> Sign In > Insert Username (luismelo) and Password (mypass)
 	
 
 ### Acceptance test
@@ -41,7 +41,7 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| At home screen click in the add game icon| The game popup is trigger.  |
+| At home page, click in the add game icon.| The create game page is shown.  |
 | Insert Title and click Submit | a red message is show to the user saying what is the field he forgot to field.|
 | Insert Title, Location, Date, Duration, Number of players and open slots (open slot greater than number of players) and click Submit | A red message is show to the user saying that Open Slot should be less than number of players.|
 | Insert Title, Location, Date, Duration, Number of players and open slots (Date less than actual date) and click Submit | red message is show to the user saying that Date should be greater than actual date.|
