@@ -11,23 +11,6 @@
 
 ### Scenario: User try to create a new game
 
-      - In Home Screen add a button to create a new game
-      - Click the create button
-      - A popup is triggered
-      - Create a form with the title "+ Game" that will contain:    
-           * Title - input
-           * Location - autocomplete box
-           * Date - date field
-           * Duration - spinner
-           * Number of Players - Combobox
-           * Open Slots - Combobox
-
-         Actions:
-           * Submit - button
-           * Cancel - button
-      - Insert the information
-      - Click Submit
-
 ### Validations:
 		* All the information should be insert
 		* Date should be greater than actual Date
