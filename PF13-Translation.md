@@ -11,9 +11,6 @@
 
 ### Scenario:  Visitor decides the language for the platform
 
-	- In Presentation Page insert the combobox for selecting language
-	- Select a language
-
 ### Acceptance test
 
 | Input  | Expected Result |
