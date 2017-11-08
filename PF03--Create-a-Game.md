@@ -34,7 +34,7 @@
 ### Pre-Conditions 
 
 	The user is already logged in: 
-	Account> Sign In > Insert Username (luismelo) and Password (mypass)
+	Account> Sign In > Insert Username (**luismelo**) and Password (**mypass**)
 	
 
 ### Acceptance test
@@ -42,11 +42,11 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| At home page, click in the add game icon.| The create game page is shown.  |
-| Insert Title and click Submit | a red message is show to the user saying what is the field he forgot to field.|
-| Insert Title, Location, Date, Duration, Number of players and open slots (open slot greater than number of players) and click Submit | A red message is show to the user saying that Open Slot should be less than number of players.|
-| Insert Title, Location, Date, Duration, Number of players and open slots (Date less than actual date) and click Submit | red message is show to the user saying that Date should be greater than actual date.|
-| Click Cancel | The user is redirect to the Home Screen.|
-| At home screen click in the add game icon| The game popup is trigger.  |
-| Insert Title, Location, Date, Duration, Number of players and open slots (open slot less than number of players and date greater than actual date) and click Submit  | The user is redirect to the Home Screen.|
-| Verify in the table that the game was created | It is verify with success.|
+| At Home Page, click in the add game icon.| The create game page is shown.  |
+| Insert Title and click Submit | A red message is shown to the user saying what field he forgot to insert.|
+| Insert Title, Location, Date, Duration, Number of players and open slots (open slot greater than number of players) and click Submit | A red message is shown to the user saying that Open Slot should be less than number of players.|
+| Insert Title, Location, Date, Duration, Number of players and open slots (Date less than actual date) and click Submit. | A red message is shown to the user saying that Date should be greater than actual date.|
+| Click Cancel | The user is redirect to the Home Page.|
+| At Home Page click in the add game icon.| The create game page is shown.  |
+| Insert Title, Location, Date, Duration, Number of players and open slots (open slot less than number of players and date greater than actual date) and click Submit.  | The user is redirect to the Home Screen.|
+| Verify in the game table that the game was created. | It is verify with success.|
