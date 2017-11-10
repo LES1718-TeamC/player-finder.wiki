@@ -44,7 +44,7 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you haven't created or joined a game, at home screen, click "My Games" | You are redirect to ![My Games](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true) page with the game tables empty. |
+| If you haven't created or joined a game, at home screen, click "My Games" | You are redirect to ![https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true](My Game) with the game tables empty. |
 | Click add game and insert a new game. | The game is created with sucess.|
 | Verify in the game table that you have the new game inserted.| It is verify with success.|
 | Click Home. | You are redirect to the Home Screen.|
