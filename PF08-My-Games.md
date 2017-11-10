@@ -44,10 +44,10 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you haven't created or joined a game, at home screen, click "My Games" | You are redirect to ![https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true](My Game) with the game tables empty. |
+| If you haven't created or joined a game, at home screen, click "My Games" | You are redirect to [My Games](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true) with the game tables empty. |
 | Click add game and insert a new game. | The game is created with sucess.|
 | Verify in the game table that you have the new game inserted.| It is verify with success.|
-| Click Home. | You are redirect to the Home Screen.|
-| In  ![Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true) join a slot in a game.| You have joinned the game.|
-| Click "My Games".| You are redirect to ![My Games](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true) page.|
+| Click Home. | You are redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
+| In  Home Page join a slot in a game.| You have joinned the game.|
+| Click "My Games".| You are redirect to [My Games](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true) page.|
 | Verify at my games table that you have the game you created and the game you joinned a slot.| It is verify with success.|
