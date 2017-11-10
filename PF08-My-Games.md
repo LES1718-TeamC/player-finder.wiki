@@ -8,23 +8,7 @@
 	I want to see the all my games,
 	So that I can´t forget any game.
 
-### Scenario: User can see all the games that he created or joined (the games aren't achieved).
-
-	- Insert a button Home Screen: "My Games"
-	- Click in My Games button
-	- The My Games Screen is shown with my game list
-	- The game list has a table:
-		* Title 
-		* Date
-		* Duration
-		* Number of players
-		* Open Slots
-		* Location
-		* Owner
-		* Status 
-		Actions:
-		* If the user is the game owner you can edit the game;
-		* If the user is not the game owner and joined it he can cancel.
+### Scenario: User can see all the games that he created or joined (the games aren't achieved).	
 	
 ### Test Data
 
@@ -50,8 +34,9 @@
 
 ### Pre-Conditions 
 
-	The user is already logged in.
-	A game should be insert.
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
+	The user logged should have created a game.
 	
 
 ### Acceptance test
