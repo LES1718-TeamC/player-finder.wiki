@@ -42,7 +42,7 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Click Edit User Profile. | You are redirect to the [edit profile page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Edit%20Profile%20Page.png?raw=true). |
+| Click Edit User Profile. | You are redirect to the [Edit Profile Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Edit%20Profile%20Page.png?raw=true). |
 | Click Cancel. | You are redirect to [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true). |
 | Click Edit User Profile. | You are redirect to the [Edit Profile Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Edit%20Profile%20Page.png?raw=true). |
 | Insert a new password and a confirm new password but different from each other and click Update.| A red pop up should appear in the text boxes where the error occurs. |
