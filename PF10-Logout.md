@@ -11,17 +11,15 @@
 
 ### Scenario: User try to logout from the platform
 
-	- Insert a logout button in the menu bar;
-	- Click in logout button in Home Screen.
-	
 
 ### Pre-Conditions 
 
-	The user is already logged in.
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
 	
 
 ### Acceptance test
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Click in logout button in the menu.| You are redirect to the Presentation Page. |
+| Click in logout button in the menu.| You are redirect to the [Presentation Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Presentation%20Page.png?raw=true). |
