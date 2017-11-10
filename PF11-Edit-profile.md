@@ -10,31 +10,12 @@
 
 ### Scenario:  User try to update is profile
 
-	- In Home Screen add a button to edit profile
-	- Click the edit profile button
-	- Redirect to Edit Profile Page
-	- Create a form that will contain:
-			* The user photo
-			* Name - input
-			* Username - input
-			* Email - input
-			* New Password - input
-			* Confirm New Password - input
-			Actions:
-				* Update - button
-				* Cancel - button
-				* Update Photo - button 
-	- Insert the information
-	- Click Update photo
- 	- Click Update
-
 ### Validations:
 	* Password must be at least 6 characters
 	* Password and your confirmation will be the same
 	* Name and username can not be empty
 	* Email must follow a valid format
 	* Photo must be jpg or png
-
 
 ### Test Data:
 	- Example of Success:
@@ -53,19 +34,20 @@
 
 ### Pre-Conditions 
 
-	The user is already logged in.
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
 	
 
 ### Acceptance test
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Click Edit User Profile. | You are redirect to the edit profile page. |
-| Click Edit User Profile. | You are redirect to the edit profile page. |
-| Click Cancel. | You are redirect to home screen. |
+| Click Edit User Profile. | You are redirect to the [edit profile page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Edit%20Profile%20Page.png?raw=true) |
+| Click Cancel. | You are redirect to [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true). |
+| Click Edit User Profile. | You are redirect to the [edit profile page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Edit%20Profile%20Page.png?raw=true) |
 | Insert a new password and a confirm new password but different from each other and click Update| A red pop up should appear in the text boxes where the error occurs. |
 | Insert a new photo and click Update Photo.| The upload is a success. |
-| Insert a new password and a confirm new password but use the same and click Update| You are redirect to home screen.|
-| Click logout.| You are redirect to presentation page.|
+| Insert a new password and a confirm new password but use the same and click Update| You are redirect to [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
+| Click logout.| You are redirect to [Presentation Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Presentation%20Page.png?raw=true).|
 | Click sign in.| You are redirect to login page.|
-| Insert the username and the new password| You are redirect to Home Screen.|
+| Insert the username and the new password| You are redirect to [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
