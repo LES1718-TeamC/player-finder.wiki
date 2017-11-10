@@ -44,10 +44,10 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you haven't created or joined a game, at home screen, click "My Games" | You are redirect to My Games page with the game tables empty. |
+| If you haven't created or joined a game, at home screen, click "My Games" | You are redirect to ![My Games](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true) page with the game tables empty. |
 | Click add game and insert a new game. | The game is created with sucess.|
-| Verify in the game table that you have an insert in the table with the new game.| It is verify with success.|
+| Verify in the game table that you have the new game inserted.| It is verify with success.|
 | Click Home. | You are redirect to the Home Screen.|
-| In  Home Screen join a slot in a game.| You have joinned the game.|
-| Click "My Games".| You are redirect to My Games page.|
-| Verify in the my games table that you have the game you created and the game you joinned a slot.| It is verify with success.|
+| In  ![Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true) join a slot in a game.| You have joinned the game.|
+| Click "My Games".| You are redirect to ![My Games](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/My%20Games.png?raw=true) page.|
+| Verify at my games table that you have the game you created and the game you joinned a slot.| It is verify with success.|
