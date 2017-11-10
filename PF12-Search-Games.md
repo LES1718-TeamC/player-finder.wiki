@@ -13,9 +13,6 @@
 
 ### Scenario:  User try to search a game
 
-	- In Home Screen or My Games add search bar
-	- Insert a date in the search bar
-
 ### Test Data
 
 	- Example of Success:
@@ -28,7 +25,8 @@
 
 ### Pre-Conditions 
 
-	The user is already logged in.
+	The user is already logged in: 
+	Account> Sign In > Insert Username (luismelo) and Password (mypass)
 	A game should be insert.
 	
 ### Acceptance test
