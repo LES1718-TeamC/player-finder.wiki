@@ -14,10 +14,11 @@
 
 ### Pre-Conditions 
 	The user is already
-[register in the platform](https://github.com/LES1718-TeamC/player-	 	 	 finder/raw/master/docs/images/Register%20Page.png?raw=true)
+[register in the platform.](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Register%20Page.png?raw=true)
+
 	
 ### Acceptance test
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Select facebook sign in. | You are redirect to Home Screen.|
+| Select facebook sign in. | You are redirect to[Home Page.](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
