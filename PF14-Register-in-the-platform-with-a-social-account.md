@@ -11,9 +11,6 @@
 
 ### Scenario:  Visitor try to sign in with a social account
 
-	- In Presentation Page insert a button to register with a social account such as Facebook
-	- Select Facebook register
-
 ### Acceptance test
 
 | Input  | Expected Result |
