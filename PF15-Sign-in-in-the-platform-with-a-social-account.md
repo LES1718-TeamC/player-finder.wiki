@@ -14,7 +14,7 @@
 
 ### Pre-Conditions 
 	The user is already
-	[register in the platform](https://github.com/LES1718-TeamC/player-	 	 	 finder/raw/master/docs/images/Register%20Page.png?raw=true)
+[register in the platform](https://github.com/LES1718-TeamC/player-	 	 	 finder/raw/master/docs/images/Register%20Page.png?raw=true)
 	
 ### Acceptance test
 
