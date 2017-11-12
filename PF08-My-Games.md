@@ -36,8 +36,7 @@
 
 	The user is already logged in: 
 	Account> Sign In > Insert Username (luismelo) and Password (mypass)
-	The user logged should have created
-	[a game](https://github.com/LES1718-TeamC/player-finder/wiki/PF03--Create-a-Game).
+[The user logged should have created a game](https://github.com/LES1718-TeamC/player-finder/wiki/PF03--Create-a-Game).
 	
 
 ### Acceptance test
