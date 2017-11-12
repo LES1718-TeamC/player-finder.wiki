@@ -11,11 +11,10 @@
 
 ### Scenario:  User try to sign in with a social account 
 
-	- In login page insert a login with social account like Facebook
-	- Select Facebook login
 
 ### Pre-Conditions 
-	The user is already in login page.
+	The user is already in register in the platform.
+[register in the platform](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Register%20Page.png?raw=true)
 	
 ### Acceptance test
 
