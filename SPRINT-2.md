@@ -45,5 +45,5 @@ So that I can monitor it.
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Adélia | Team work for solving problems.  | Managing better time.  | Splitting tasks | ---  | Testing user stories. |
 | Luís | Clear and constant communication were key in this sprint. | Time management. | We should have planned better this sprint. | ---- | We should continue to communicate and work together |
-| João|  |  |  |   |   |
+| João| Transparent communication between all elements | Have a better sense of the time that some tasks take to be completed | ----- |  ----- | -----  |
 | Leonardo | We solved problems | Communication and manage better our time | Fix production environment | ----- | communication |
