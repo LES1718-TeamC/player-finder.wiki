@@ -6,5 +6,20 @@
 
 ## Sprint Review
 
+### User Stories
 
-## Retrospective
+
+
+
+### Demo
+
+
+
+# Retrospective
+
+| Collaborator | What did we do well? | What should we have done better? | What should we start doing? | What should we stop doing? |  What should we keep doing? |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Adélia | Team work for solving problems.  | Managing better time.  | Splitting tasks | ---  | Testing user stories. |
+| Luís |   | |  |  |
+| João|  |  |  |   |   |
+| Leonardo |  |   |  |  | |
