@@ -3,6 +3,7 @@
 
 ## End
 
+![Finished](https://github.com/LES1718-TeamC/player-finder/blob/dev/docs/sprint/Sprint2_3.png?raw=true)
 
 ## Sprint Review
 
