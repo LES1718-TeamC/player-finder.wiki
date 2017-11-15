@@ -18,7 +18,7 @@
 
 # Retrospective
 
-| Collaborator | What did we do all? | What should we have done better? | What should we start doing? | What should we stop doing? |  What should we keep doing? |
+| Collaborator | What did we do well? | What should we have done better? | What should we start doing? | What should we stop doing? |  What should we keep doing? |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Adélia |  |  | |  |  |
 | Luís | | |  |  |  |
