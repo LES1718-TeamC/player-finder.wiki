@@ -9,6 +9,29 @@
 ### User Stories
 
 
+**PF03 - Create a game**
+
+As a User, 
+I want to create a new game, 
+So that others can join.
+
+**PF05 - Edit the game**
+
+As a game owner, 
+I want to update an existing game, 
+So that I can change information about the game.
+
+**PF06 - Delete Game**
+
+As a game owner,
+I want to delete an existing game,
+So that I can cancel it.
+
+**PF12 - Search Games**
+
+As a User, 
+I want to search for a game, 
+So that I can monitor it.
 
 
 ### Demo
