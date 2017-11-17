@@ -6,3 +6,4 @@
 + [Sprint 1](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-1)
 + [Sprint 2](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-2)
 + [Sprint 3](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-3)
++ [Sprint 4](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-4)
