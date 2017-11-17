@@ -37,6 +37,9 @@ So that I can monitor it.
 
 ### Demo
 
+![demo_1](https://github.com/LES1718-TeamC/player-finder/blob/dev/docs/nov-17-2017%2008-07-37.gif?raw=true)
+![demo_2](https://github.com/LES1718-TeamC/player-finder/blob/dev/docs/nov-17-2017%2008-07-49.gif?raw=true)
+![demo_3](https://github.com/LES1718-TeamC/player-finder/blob/dev/docs/nov-17-2017%2008-07-58.gif?raw=true)
 
 
 # Retrospective
