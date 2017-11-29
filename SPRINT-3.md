@@ -24,6 +24,7 @@ As a User, I want to see all the games, so that I can monitor the games.
 
 ### Demo
 
+![](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/sprint/Spring%203%20work.png)
 
 
 # Retrospective
