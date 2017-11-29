@@ -33,5 +33,5 @@ As a User, I want to see all the games, so that I can monitor the games.
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Adélia |  |  | |  |  |
 | Luís | | |  |  |  |
-| João|We were able to configure the continuous integration and deployment servers and finish the proposed issues|  | ----- | -----  | ----- | Keep up the good work |
+| João|We were able to configure the continuous integration and deployment servers and finish the proposed issues|  ----- | ----- | ----- | Keep up the good work |
 | Leonardo |  |  |  |  |   |
