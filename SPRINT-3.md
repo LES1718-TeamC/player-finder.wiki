@@ -20,10 +20,9 @@ As a player, I want to cancel my registration, so that I can't participate in th
 
 **PF09 - List all games**
 
+As a User, I want to see all the games, so that I can monitor the games.
+
 ### Demo
-
-
-
 
 
 
