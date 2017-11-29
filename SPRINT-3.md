@@ -10,8 +10,19 @@
 
 ### User Stories
 
+PF04 - Join a slot in a game
+
+As a User, I want to be able to join an existing game, so that I can have fun.
+
+PF07 - Cancel my slot
+
+As a player, I want to cancel my registration, so that I can't participate in this game.
+
+PF09 - List all games
 
 ### Demo
+
+
 
 
 
