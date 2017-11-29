@@ -4,7 +4,7 @@
 
 ## End
 
-
+![](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/sprint/Sprint%203%20end.png)
 
 ## Sprint Review
 
