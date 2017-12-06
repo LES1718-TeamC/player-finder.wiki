@@ -1,5 +1,9 @@
 # Welcome to the TeamC_LES_17-18 wiki!
 
+## Continuous Integration Server
+http://10.227.243.22:8080/
+user: admin
+
 ## Production Server
 player-finder-prod.herokuapp.com/#/
 
