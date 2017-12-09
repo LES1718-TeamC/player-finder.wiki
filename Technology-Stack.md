@@ -16,7 +16,6 @@ We configured JHipster to generate a SPA using the above technologies.
 - [Jackson](https://github.com/FasterXML/jackson)
 - [Metrics](http://metrics.dropwizard.io/3.2.3/)
 - [Liquibase](http://www.liquibase.org/)
-- [Elasticsearch](https://www.elastic.co/)
 - [MySQL](https://www.mysql.com/)
 
 We configured JHipster to generate the back-end application using the above technologies.
