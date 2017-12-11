@@ -10,6 +10,30 @@
 
 ### User Stories
 
+     PF08 - My Games
+     As a player,
+     I want to see the all my games,
+     So that I can´t forget any game.
+
+
+    PF11-Edit profile
+    As a User,
+    I want to edit my profile,
+    So I can update my personal information.
+
+
+    PF14- Register in the platform with a social account
+    As a Visitor, 
+    I want to register in the platform with a social account, 
+    So that I can use the platform.
+
+    PF15-Sign in in the platform with a social account
+    As a User,
+    I want to sign in in the platform with a social account, 
+    So that I can use the platform.
+
+
+
 
 ### Demo
 
