@@ -1,6 +1,6 @@
 ## Mockup
 
-![editurl](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Edit%20Game%20Page.png?raw=true)
+![editurl](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/Edit%20Game%20Page.png?raw=true)
 
 ## User Story and Acceptance Tests
 
