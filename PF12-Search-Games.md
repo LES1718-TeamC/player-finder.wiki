@@ -1,8 +1,8 @@
 ## Mockup
 
-![allgamessearch](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Home%20Screen.png?raw=true)
+![allgamessearch](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/Home%20Screen.png?raw=true)
 
-![mygamessearch](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/My%20Games.png?raw=true)
+![mygamessearch](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/My%20Games.png?raw=true)
 
 ## User Story and Acceptance Tests
 
