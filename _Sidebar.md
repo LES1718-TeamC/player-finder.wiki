@@ -3,7 +3,7 @@
 + [Mockups](https://github.com/TeamC-LES/player-finder/wiki/mockups)
 + [Product Vision](https://github.com/TeamC-LES/player-finder/wiki/product-vision)
 + [Technology Stack](https://github.com/TeamC-LES/player-finder/wiki/technology-stack)
-+ [Pipeline + Heroku](https://github.com/TeamC-LES/player-finder/wiki/pileline-and-Heroku)
++ [Continuous Integration and Continuous Delivery](https://github.com/TeamC-LES/player-finder/wiki/pileline-and-Heroku)
 + [Sprint 1](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-1)
 + [Sprint 2](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-2)
 + [Sprint 3](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-3)
