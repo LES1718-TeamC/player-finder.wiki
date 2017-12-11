@@ -4,9 +4,7 @@
 
 ![Pipeline](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/CICD/Screenshot%202017-12-09%2018.43.58.png?raw=true)
 
-* JaCoCo is a free code coverage library for Java, which has been created by the EclEmma team based on the lessons learned from using and integration existing libraries for many years.
 
-![Jacoco/Build](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/CICD/Screenshot%202017-12-11%2021.36.01.png?raw=true)
 http://10.227.243.22:8080/job/player-finder-dev-new/
 
 ## Heroku
