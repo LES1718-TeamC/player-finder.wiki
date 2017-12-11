@@ -1,6 +1,6 @@
 ## Mockup
 
-![Logout](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Home%20Screen.png?raw=true)
+![Logout](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/Home%20Screen.png?raw=true)
 
 ## User Story and Acceptance Tests
 
