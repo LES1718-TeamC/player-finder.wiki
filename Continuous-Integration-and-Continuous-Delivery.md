@@ -11,6 +11,8 @@ Heroku is a cloud platform as a service (PaaS) supporting several programming la
 
 ![Heroku](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/CICD/Screenshot%202017-12-11%2020.26.18.png?raw=true)
 
+https://player-finder-prod.herokuapp.com
+
 ### Deploying to Heroku
 
 Before running the sub-generator, you must install the Heroku toolbelt, and have a Heroku account created.
