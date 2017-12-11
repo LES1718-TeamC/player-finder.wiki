@@ -1,6 +1,6 @@
 ## Mockup
 
-![edit_profile](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Edit%20Profile%20Page.png?raw=true)
+![edit_profile](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/Edit%20Profile%20Page.png?raw=true)
 
 ## User Story and Acceptance Tests
 
