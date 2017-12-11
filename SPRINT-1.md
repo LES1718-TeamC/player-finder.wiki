@@ -40,7 +40,7 @@ I want to monitor the performance of the platform
 So that I can improve the performance for users.
 
 * All stories were finished.
-
+* The client has decided not to use popups but instead a page: create game, register, etc.
 
 ### Demo
 
