@@ -4,6 +4,7 @@
 + [Product Vision](https://github.com/TeamC-LES/player-finder/wiki/product-vision)
 + [Technology Stack](https://github.com/TeamC-LES/player-finder/wiki/technology-stack)
 + [Continuous Integration and Continuous Delivery](https://github.com/LES1718-TeamC/player-finder/wiki/Continuous-Integration-and-Continuous-Delivery)
++ [Coverage CI CD](https://github.com/LES1718-TeamC/player-finder/wiki/Coverage---CI-CD)
 + [Sprint 1](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-1)
 + [Sprint 2](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-2)
 + [Sprint 3](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-3)
