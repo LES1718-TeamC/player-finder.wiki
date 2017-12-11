@@ -20,7 +20,7 @@
 
 | Collaborator | What did we do well? | What should we have done better? | What should we start doing? | What should we stop doing? |  What should we keep doing? |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Adélia |  |  | |  |  |
+| Adélia | ---  | --- | --- | --- | ---  |
 | Luís | | |  |  |  |
 | João|  |  |   |   |   |
 | Leonardo |  |  |  |  |   |
