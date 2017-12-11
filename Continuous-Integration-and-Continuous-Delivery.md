@@ -4,6 +4,8 @@
 
 ![Pipeline](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/CICD/Screenshot%202017-12-09%2018.43.58.png?raw=true)
 
+http://10.227.243.22:8080/job/player-finder-dev-new/
+
 ## Heroku
 Heroku is a cloud platform as a service (PaaS) supporting several programming languages that is used as a web application deployment model. 
 
