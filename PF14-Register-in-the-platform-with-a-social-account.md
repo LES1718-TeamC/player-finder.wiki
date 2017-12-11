@@ -1,6 +1,6 @@
 ## Mockup
 
-![facebook_register](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Presentation%20Page.png)
+![facebook_register](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/Presentation%20Page.png?raw=true)
 
 ## User Story and Acceptance Tests
 
