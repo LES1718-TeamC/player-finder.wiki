@@ -17,9 +17,13 @@ Before running the sub-generator, you must install the Heroku toolbelt, and have
 
 You must also create a Heroku account and log in with the toolbelt by running the following command:
 **$ heroku login**
+
 Enter your Heroku credentials.
+
 Email: YOUR_EMAIL
+
 Password (typing will be hidden): YOUR_PASSWORD
+
 Authentication successful.
 
 To deploy your application to Heroku, run this command:
