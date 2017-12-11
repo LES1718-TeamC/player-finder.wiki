@@ -1,8 +1,8 @@
 ## Mockup
 
-![presentation](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Presentation%20Page.png?raw=true)
+![presentation](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/Presentation%20Page.png?raw=true)
 
-![register](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/Register%20Page.png?raw=true)
+![register](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/Register%20Page.png?raw=true)
 
 ## User Story and Acceptance Tests
 
