@@ -1,6 +1,6 @@
 ## Mockup
 
-![mygames](https://github.com/LES1718-TeamC/player-finder/blob/master/docs/images/My%20Games.png?raw=true)
+![mygames](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/balsamiq_mocks/My%20Games.png?raw=true)
 
 ## User Story and Acceptance Tests
 
