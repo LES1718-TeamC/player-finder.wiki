@@ -16,6 +16,7 @@ Heroku is a cloud platform as a service (PaaS) supporting several programming la
 Before running the sub-generator, you must install the Heroku toolbelt, and have a Heroku account created.
 
 You must also create a Heroku account and log in with the toolbelt by running the following command:
+
 **$ heroku login**
 
 Enter your Heroku credentials.
@@ -28,6 +29,6 @@ Authentication successful.
 
 To deploy your application to Heroku, run this command:
 
-jhipster heroku
+**jhipster heroku**
 
 This should package your application in “production” mode, create an Heroku application with a database, upload your code, and start the application.
