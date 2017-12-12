@@ -17,7 +17,7 @@
 
 	- Example of Success:
 		*  asd
-		* 
+
 			
 	- Example of Error:
 		* bola
