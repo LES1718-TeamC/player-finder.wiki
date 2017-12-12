@@ -16,12 +16,11 @@
 ### Test Data
 
 	- Example of Success:
-		* 19-12-2017
-		* Indoor Arca D'Agua
+		*  asd
+		* 
 			
 	- Example of Error:
-		* 05-10-2017
-		* Matosinhos games
+		* bola
 
 ### Pre-Conditions 
 
