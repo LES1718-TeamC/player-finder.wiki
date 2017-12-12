@@ -43,9 +43,8 @@
 | Input  | Expected Result |
 | ------------- | ------------- |
 | If you are the game owner, at [Game Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the edit icon.| The game edit page is shown.  |
-| Change Title and clean all the other fields of input and click Submit. | A red message is shown to the user saying what is the field he forgot to field.|
-| Insert Location,  Starting Date and Hour, Finishing Date and Hour, Number of players and Open Slots (open slot greater than number of players) and click Submit. | A red message is show to the user saying that Open Slot should be less than number of players.|
-| Change open slots (open slot less than number of players) and date (Date less than actual date) and click Submit. | A red message is shown to the user saying that Date should be greater than actual date.|
+| Change Title and clean all the other fields of input and click Submit. | A red message is shown to the user saying what are the fields he forgot to fill out.|
+| Insert Location,  Starting Date and Hour, Finishing Date and Hour, Number of players and Open Slots (open slot greater than number of players) and click Submit. | It is not possible to save it.|
 | Click Cancel. | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
 | If you are the game owner, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the edit icon.| The game edit page is shown.|
 | Verify that information didn't change.| It is verify with success.|
