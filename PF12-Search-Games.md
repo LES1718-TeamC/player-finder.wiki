@@ -33,5 +33,4 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Insert a date that you know you have games. | The table will show all the games for that date. |
-| Insert a field that you know you have games. | The table will show all the games for that field.|
+| Insert a title that you know you have games. | The table will show all the games with that title. |
