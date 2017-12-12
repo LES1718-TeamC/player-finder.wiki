@@ -43,7 +43,7 @@
 | Input  | Expected Result |
 | ------------- | ------------- |
 | Click Sign In into Account. | Visitor is redirect to the [Login Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Login%20Page.png?raw=true). |
-| Click Sign In. |  A red message is shown to the user: "Username or Password is invalid. Please try again."|
-| Insert only the Username and click Sign In. |  A red message is show to the user: "Username or Password is invalid. Please try again."|
-| Insert Username and Password that isn't register and click Sign In. | A red message is shown to the user: "Username or Password is invalid. Please try again."|
+| Click Sign In. |  A red message is shown to the user: "Failed to sign in! Please check your credentials and try again.".|
+| Insert only the Username and click Sign In. |  A red message is show to the user: "Failed to sign in! Please check your credentials and try again.".|
+| Insert Username and Password that isn't register and click Sign In. | A red message is shown to the user: "Failed to sign in! Please check your credentials and try again.".|
 | Insert Username and Password that is register and click Sign In. | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
