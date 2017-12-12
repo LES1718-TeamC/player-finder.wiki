@@ -32,5 +32,5 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Find a game that have open slots > 0 and you are not the ownwer and click in add button "Get a Slot". | A popup is trigged with the information "You have been added to the game". |
-| Verify that if your the game owner you cannot join the game because the add button "Get a Slot" doesn´t exist. | The verification is verify with success.|
+| Find a game that have open slots > 0 and you are not the ownwer and click in add button "Get a Slot". | The icon change. |
+| Verify that the icon now is red and shows a minus. | The verification is verify with success.|
