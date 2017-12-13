@@ -34,4 +34,4 @@ As a User, I want to see all the games, so that I can monitor the games.
 | Adélia | CI and CD with Jenkins was a successfully goal. | ---- |---- | -----  | Keep up the good work |
 | Luís | We add CI and CD with jenkins successfully and we were able to be really productive in our limited time. | --| we should start doing more quick meetings to establish baselines and be all in the same page | ---  | we should keep working as a team. |
 | João|We were able to configure the continuous integration and deployment servers and finish the proposed issues|  ----- | ----- | ----- | Keep up the good work |
-| Leonardo |  |  |  |  |   |
+| Leonardo | Production environment is working!! | Nothing | ---- | ----- | Keep working  |
