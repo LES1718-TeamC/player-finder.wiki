@@ -50,6 +50,6 @@
 | Collaborator | What did we do well? | What should we have done better? | What should we start doing? | What should we stop doing? |  What should we keep doing? |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Adélia | ---  | --- | --- | --- | ---  |
-| Luís | | |  |  |  |
+| Luís | We proudly close all the User Stories remaining and projected to this sprint, making a good project closure.  | --- | --- | --- | --- |
 | João|  |  |   |   |   |
 | Leonardo | |  |  |  |   |
