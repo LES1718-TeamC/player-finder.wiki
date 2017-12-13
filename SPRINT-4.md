@@ -34,6 +34,8 @@
 
 
 * Facebook - It wasn't possible to configure Privacy Policy URL. It was decided to configure twitter instead.
+* We have finished all the US.
+* We have some issues to improve such as email notification and cancel button. 
 
 ### Demo
 
