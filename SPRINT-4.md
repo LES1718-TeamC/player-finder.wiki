@@ -39,6 +39,9 @@
 
 ### Demo
 
+![my games](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/sprint/Dec-13-2017%2013-27-21.gif?raw=true)
+
+![Register and Sign in With Twitter](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/sprint/Dec-13-2017%2013-41-16.gif?raw=true)
 
 Facebook
 
