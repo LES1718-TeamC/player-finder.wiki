@@ -9,4 +9,4 @@
 + [Sprint 2](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-2)
 + [Sprint 3](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-3)
 + [Sprint 4](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-4)
-+ [Unit Tests](https://github.com/LES1718-TeamC/player-finder/wiki/unit-tests)
++ [Unit Tests](https://github.com/LES1718-TeamC/player-finder/wiki/Unit-Tests)
