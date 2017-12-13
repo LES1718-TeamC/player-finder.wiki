@@ -33,7 +33,7 @@
     So that I can use the platform.
 
 
-
+* Facebook - It wasn't possible to configure Privacy Policy URL. It was decided to configure twitter instead.
 
 ### Demo
 
