@@ -48,4 +48,4 @@ Facebook
 | Adélia | ---  | --- | --- | --- | ---  |
 | Luís | | |  |  |  |
 | João|  |  |   |   |   |
-| Leonardo |  |  |  |  |   |
+| Leonardo | |  |  |  |   |
