@@ -10,3 +10,7 @@
 + [Sprint 3](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-3)
 + [Sprint 4](https://github.com/LES1718-TeamC/player-finder/wiki/SPRINT-4)
 + [Unit Tests](https://github.com/LES1718-TeamC/player-finder/wiki/Unit-Tests)
++ [Installation instructions](https://github.com/LES1718-TeamC/player-finder/wiki/Installation-Instructions)
++ [User manual](https://github.com/LES1718-TeamC/player-finder/wiki/Unit-Tests)
++ [Development documentation](https://github.com/LES1718-TeamC/player-finder/wiki/Development-documentation)
+
