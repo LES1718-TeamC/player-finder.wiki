@@ -51,5 +51,5 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Adélia | ---  | --- | --- | --- | ---  |
 | Luís | We proudly close all the User Stories remaining and projected to this sprint, making a good project closure.  | --- | --- | --- | --- |
-| João|  |  |   |   |   |
+| João|Finished all user stories.  | Fixed all the existing bugs. |---   |---   |---   |
 | Leonardo | |  |  |  |   |
