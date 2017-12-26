@@ -29,3 +29,15 @@
 ![Login](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/login_scenario.png?raw=true)
 #### Register
 ![register](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/register_scenarios.png?raw=true)
+
+### Component Diagram
+![Componet Diagram](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/Component_Diagram.png?raw=true)
+
+### Deployment Diagram
+![Deployment Diagram](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/Deployment_Diagram.png?raw=true)
+
+### Artifacts and Component Diagram
+![Artifacts and Component Diagram](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/Artifacts_and_Components_Diagram.png?raw=true)
+
+### Interface and Service Diagram
+![Artifacts and Services Diagram](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/Interfaces_and_Services_Diagram.png?raw=true)
