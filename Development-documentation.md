@@ -5,3 +5,25 @@
 * IDE: IntelliJ IDEA
 
 ## System Architecture
+### Class Diagram
+
+![Class Diagram](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/class_diagram.png?raw=true)
+
+### Use Case Diagram
+![Use Case Diagram](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/use_case_diagram.png?raw=true)
+
+### Activity Diagram
+#### Select Game
+![Select Game](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/select_game_activity_diagram.png?raw=true)
+#### Create Game
+![Create Game](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/Activity_Diagrama_Create_Game.png?raw=true)
+
+### Sequence Diagram
+#### Login
+![Login](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/login_sequence_diagram.png?raw=true)
+#### Game
+![Game](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/game_sequence_diagram.png?raw=true)
+
+### Scenarios
+#### Login
+![Login](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/login_scenario.png?raw=true)
