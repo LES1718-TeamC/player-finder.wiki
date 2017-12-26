@@ -27,3 +27,5 @@
 ### Scenarios
 #### Login
 ![Login](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/login_scenario.png?raw=true)
+#### Register
+![register](https://github.com/LES1718-TeamC/player-finder/blob/staging/docs/register_scenarios.png?raw=true)
