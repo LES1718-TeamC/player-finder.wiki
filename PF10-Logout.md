@@ -22,4 +22,4 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Click in logout button in the menu.| You are redirect to the [Presentation Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Presentation%20Page.png?raw=true). |
+| Click in logout button in the menu.| You are redirect to the [Presentation Page](https://github.com/LES1718-TeamC/player-finder/raw/dev/docs/images/Presentation%20Page.png?raw=true). |
