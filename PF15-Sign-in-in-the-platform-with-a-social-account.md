@@ -20,4 +20,4 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Select facebook sign in. | You are redirect to [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
+| Select facebook sign in. | You are redirect to [Home Page](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/balsamiq_mocks/Home%20Screen.png).|
