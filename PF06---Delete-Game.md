@@ -34,6 +34,6 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you are the game owner, at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the edit icon.| The game edit page is shown.  |
-| Click Delete icon. | The user is redirect to the [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true).|
+| If you are the game owner, at [Home Page](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/balsamiq_mocks/Home%20Screen.png), click in the edit icon.| The game edit page is shown.  |
+| Click Delete icon. | The user is redirect to the [Home Page](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/balsamiq_mocks/Home%20Screen.png).|
 | Verify in the game table that the game status changed to canceled. | It is verify with success.|
