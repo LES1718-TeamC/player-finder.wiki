@@ -34,6 +34,6 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| If you have already joined a game, at [Game Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), click in the remove button on the game table at the home page.| The icon changed colour to green and symbol "plus".  |
+| If you have already joined a game, at [Game Page](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/balsamiq_mocks/Home%20Screen.png), click in the remove button on the game table at the home page.| The icon changed colour to green and symbol "plus".  |
 | Verify in the game table that you can join the slot again.| It is verify with success.|
 | Verify in the game table that the open slot increased.| It is verify with success.|
