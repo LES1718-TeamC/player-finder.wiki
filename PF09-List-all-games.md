@@ -22,5 +22,5 @@
 
 | Input  | Expected Result |
 | ------------- | ------------- |
-| Verify that at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), you can see a game that you created.| It is verify with success. |
-| Verify that at [Home Page](https://github.com/LES1718-TeamC/player-finder/raw/master/docs/images/Home%20Screen.png?raw=true), you have a game to join a slot.| It is verify with success. |
+| Verify that at [Home Page](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/balsamiq_mocks/Home%20Screen.png), you can see a game that you created.| It is verify with success. |
+| Verify that at [Home Page](https://raw.githubusercontent.com/LES1718-TeamC/player-finder/staging/docs/balsamiq_mocks/Home%20Screen.png), you have a game to join a slot.| It is verify with success. |
